@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\J1002\\Desktop\\weight\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\chartutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\chartutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\aboutform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\aboutform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\passwordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\passwordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\form_splashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\form_splashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\form_splashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\form_splashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\sharp7\\s7client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\sharp7\\s7client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|c:\\users\\j1002\\desktop\\weight\\weightingsoftware\\sharp7\\s7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED0BE53D-2E83-4432-B984-09483130DB22}|WeightingSoftware\\WeightingSoftware.csproj|solutionrelative:weightingsoftware\\sharp7\\s7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 685,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\MainForm.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\MainForm.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\MainForm.cs",
+              "RelativeToolTip": "WeightingSoftware\\MainForm.cs",
+              "ViewState": "AgIAAP8BAAAAAAAAAAAswB0DAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:49:45.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form_SplashScreen.cs",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Form_SplashScreen.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\Form_SplashScreen.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Form_SplashScreen.cs",
+              "RelativeToolTip": "WeightingSoftware\\Form_SplashScreen.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowBEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:47:37.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AboutForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\AboutForm.Designer.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\AboutForm.Designer.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\AboutForm.Designer.cs",
+              "RelativeToolTip": "WeightingSoftware\\AboutForm.Designer.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAADgv98AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:45:09.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\MainForm.Designer.cs",
+              "RelativeToolTip": "WeightingSoftware\\MainForm.Designer.cs",
+              "ViewState": "AgIAAJUIAAAAAAAAAAAiwI4IAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:31:33.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PassWordForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\PassWordForm.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\PassWordForm.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\PassWordForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "WeightingSoftware\\PassWordForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:16:59.399Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\MainForm.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\MainForm.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\MainForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "WeightingSoftware\\MainForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:17:03.196Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form_SplashScreen.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Form_SplashScreen.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\Form_SplashScreen.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Form_SplashScreen.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "WeightingSoftware\\Form_SplashScreen.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:48:50.325Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChartUtils.cs",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\ChartUtils.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\ChartUtils.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\ChartUtils.cs",
+              "RelativeToolTip": "WeightingSoftware\\ChartUtils.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv0IAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:45:03.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AboutForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\AboutForm.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\AboutForm.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\AboutForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "WeightingSoftware\\AboutForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:48:48.978Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Program.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\Program.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Program.cs",
+              "RelativeToolTip": "WeightingSoftware\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:36:08.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "S7.cs",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Sharp7\\S7.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\Sharp7\\S7.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Sharp7\\S7.cs",
+              "RelativeToolTip": "WeightingSoftware\\Sharp7\\S7.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAADgv3oAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:41:55.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "S7Client.cs",
+              "DocumentMoniker": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Sharp7\\S7Client.cs",
+              "RelativeDocumentMoniker": "WeightingSoftware\\Sharp7\\S7Client.cs",
+              "ToolTip": "C:\\Users\\J1002\\Desktop\\weight\\WeightingSoftware\\Sharp7\\S7Client.cs",
+              "RelativeToolTip": "WeightingSoftware\\Sharp7\\S7Client.cs",
+              "ViewState": "AgIAAAMGAAAAAAAAAAAEwOMFAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:42:06.557Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

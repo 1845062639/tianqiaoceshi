@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{ED0BE53D-2E83-4432-B984-09483130DB22}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WeightingSoftware</RootNamespace>
+    <AssemblyName>WeightingSoftware</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>WeightingSoftware.ico</ApplicationIcon>
+    <StartupObject>WeightingSoftware.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AlphaBlendTextBox">
+      <HintPath>..\..\..\..\..\Program Files (x86)\天桥称重软件\AlphaBlendTextBox.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.BonusSkins.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.Data.Desktop.v23.1, Version=23.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DevExpress 23.1\Components\Bin\Framework\DevExpress.Data.Desktop.v23.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Drawing.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.Printing.v23.1.Core">
+    </Reference>
+    <Reference Include="DevExpress.Data.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.DataAccess.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.DataVisualization.v23.1.Core">
+    </Reference>
+    <Reference Include="DevExpress.Spreadsheet.v23.1.Core">
+    </Reference>
+    <Reference Include="DevExpress.Utils.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.Charts.v23.1.Core">
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v23.1.UI">
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.XtraGauges.v23.1.Core">
+    </Reference>
+    <Reference Include="DevExpress.XtraGauges.v23.1.Win">
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.XtraLayout.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.XtraNavBar.v23.1">
+    </Reference>
+    <Reference Include="DevExpress.XtraSpreadsheet.v23.1">
+    </Reference>
+    <Reference Include="dog_net_windows">
+      <HintPath>..\..\..\..\..\Program Files (x86)\天桥称重软件\dog_net_windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AboutForm.Designer.cs">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChartUtils.cs" />
+    <Compile Include="DataOP.cs" />
+    <Compile Include="Form_SplashScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_SplashScreen.Designer.cs">
+      <DependentUpon>Form_SplashScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MySQL.cs" />
+    <Compile Include="PassWordForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PassWordForm.Designer.cs">
+      <DependentUpon>PassWordForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="RibbonLogoHelper.cs" />
+    <Compile Include="Sharp7\MsgSocket.cs" />
+    <Compile Include="Sharp7\S7.cs" />
+    <Compile Include="Sharp7\S7Client.cs" />
+    <Compile Include="Sharp7\S7Consts.cs" />
+    <Compile Include="Sharp7\S7MultiVar.cs" />
+    <Compile Include="VendorCode.cs" />
+    <Compile Include="WeightAdd.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AboutForm.resources" />
+    <EmbeddedResource Include="Form_SplashScreen.resources" />
+    <EmbeddedResource Include="MainForm.resources" />
+    <EmbeddedResource Include="PassWordForm.resources" />
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
